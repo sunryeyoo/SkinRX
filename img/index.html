@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkinRX</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/font.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/skinRXstyle.css" />
+  </head>
+  <body>
+    <nav id="gnb">
+      <div class="container gnb_inner">
+        <h6><a href="#">즐겨찾기</a><span class="ir_pm">즐겨찾기아이콘</span></h6>
+        <h2 class="ir_pm">유틸리티 메뉴</h2>
+        <ul>
+          <li><a href="#">로그인</a></li>
+          <li><a href="#">회원가입</a></li>
+          <li><a href="#">My</a><span class="ir_pm">하트아이콘</span></li>
+          <li><a href="#">My SkinRX</a><span class="ir_pm">다운아이콘</span></li>
+          <li><a href="#">주문배송</a></li>
+          <li><a href="#">장바구니</a><span class="ir_pm">장바구니아이콘</span></li>
+          <li><a href="#">고객센터</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- gnb -->
+
+    <header id="header">
+      <div class="container">
+        <div class="header_inner">
+          <ul class="menu">
+            <li><a href="#" class="bar">TOP SELLER</a></li>
+            <li><a href="#" class="bar">EVENT</a></li>
+            <li><a href="#">BEAUTY TESTER</a></li>
+          </ul>
+          <h1 class="logo">
+            <a href="#">SKIN <span>Rx</span></a>
+          </h1>
+          <form class="search_box" role="search">
+            <label for="searchInput" class="ir_so">상품검색</label>
+            <input type="text" id="searchInput" placeholder="인바디, 이제 집에서 하세요" />
+            <button type="submit"><span class="ir_so">버튼</span></button>
+          </form>
+        </div>
+      </div>
+    </header>
+    <!-- //header -->
+    <nav id="nav" aria-label="상품카테고리">
+      <div class="container">
+        <ul>
+          <li><a href="#" title="By Brand">By Brand</a></li>
+          <li><a href="#" title="Skin Care">Skin Care</a></li>
+          <li><a href="#" title="Body">Body &amp; Hair</a></li>
+          <li><a href="#" title="Make up">Make up</a></li>
+          <li><a href="#" title="Health Beauty">Health Beauty</a></li>
+          <li><a href="#" title="fragrance">Fragrance</a></li>
+          <li><a href="#" title="Men">Men</a></li>
+          <li><a href="#" title="Mom&Baby">MoM &amp; Baby</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- //nav -->
+    <main is="main">
+      <div class="container">
+        <section class="main_banner" aria-label="메인 프로모션 배너">
+          <h2 class="ir_so">메인배너</h2>
+
+          <!-- swiper 슬라이딩만들기 -->
+          <div class="swiper rolling_banner">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="img/main_roll01.png" alt="" /></div>
+              <div class="swiper-slide"><img src="img/main_roll02.png" alt="" /></div>
+              <div class="swiper-slide"><img src="img/main_roll03.png" alt="" /></div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="event_inner">
+            <div class="feature_item">
+              <figcaption><h3>feature_item</h3></figcaption>
+              <figure class="feature_img">
+                <a href="#"><img src="img/feature_item.png" alt="" /></a>
+              </figure>
+              <div class="item_txt">
+                <ul>
+                  <li>Royal Apothic</li>
+                  <li>로얄아포틱 홀랜드파크 핸드크림</li>
+                  <li><span class="money">19,200</span><span class="cancel">23,750</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="main_event">
+              <span class="ir_so">메인 이벤트</span>
+            </div>
+          </div>
+        </section>
+        <!-- /////main_banner -->
+
+        <section class="special_picks" aria-label="스페셜 상품">
+          <div class="title">
+            <h2>Special Picks</h2>
+          </div>
+          <div class="pick_menu">
+            <ul>
+              <li>
+                <a href="#">Now On SkinRX<span class="triangle"></span></a>
+              </li>
+              <li>
+                <a href="#">Hot Issue Item<span class="triangle"></span></a>
+              </li>
+              <li>
+                <a href="#">Season Hot<span class="triangle"></span></a>
+              </li>
+              <li>
+                <a href="#">Special Price<span class="triangle"></span></a>
+              </li>
+            </ul>
+          </div>
+          <div class="pick_box">
+            <div class="pick">
+              <div class="pick_img"><img src="img/spe_product01.png" alt="" /></div>
+              <div class="pick_icon ir_pm">단독</div>
+              <div class="item_txt">
+                <ul>
+                  <li>Malton brown</li>
+                  <li>바디로션</li>
+                  <li><span class="money">35,700</span><span class="cancel">42,000</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="pick">
+              <div class="pick_img"><img src="img/spe_product02.png" alt="" /></div>
+              <div class="pick_icon ir_pm icon02">무료배송</div>
+              <div class="item_txt">
+                <ul>
+                  <li>Dasoda</li>
+                  <li>아이라이너</li>
+                  <li><span class="money">25,900</span><span class="cancel">37,000</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="pick">
+              <div class="pick_img"><img src="img/spe_product03.png" alt="" /></div>
+              <div class="pick_icon ir_pm">단독</div>
+              <div class="item_txt">
+                <ul>
+                  <li>Trilogy</li>
+                  <li>오일세트</li>
+                  <li><span class="money">19,200</span><span class="cancel">23,750</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="pick">
+              <div class="pick_img"><img src="img/spe_product04.png" alt="" /></div>
+              <div class="pick_icon ir_pm icon04">쿠폰</div>
+              <div class="item_txt">
+                <ul>
+                  <li>23 years oldc</li>
+                  <li>바닐라향</li>
+                  <li><span class="money">22,000</span><span class="cancel">34,000</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- /////special_picks -->
+
+        <section class="magazine" aria-label="매거진">
+          <img src="img/magazine.png" alt="" />
+        </section>
+
+        <!-- //magazine -->
+
+        <section class="brand_focus" aria-label="브랜드 포커스">
+          <div class="title">
+            <h2>Brand Focus</h2>
+          </div>
+          <div class="swiper product_box">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="img/brand_product01.png" alt="브랜드상품01" /></div>
+              <div class="swiper-slide"><img src="img/brand_product02.png" alt="브랜드상품02" /></div>
+              <div class="swiper-slide"><img src="img/brand_product03.png" alt="브랜드상품03" /></div>
+              <div class="swiper-slide"><img src="img/brand_product01.png" alt="브랜드상품01" /></div>
+              <div class="swiper-slide"><img src="img/brand_product02.png" alt="브랜드상품02" /></div>
+              <div class="swiper-slide"><img src="img/brand_product03.png" alt="브랜드상품03" /></div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </section>
+
+        <!-- //brand_focus -->
+
+        <section class="best_contents" aria-label="베스트 브랜드">
+          <div class="title">
+            <h2>Best Brand's It Beauty</h2>
+          </div>
+          <div class="best_inner">
+            <div class="best_menu">
+              <ul>
+                <li><a href="sub01.html" target="menu" class="ir_pm">menu1</a></li>
+                <li><a href="sub02.html" target="menu" class="ir_pm">menu2</a></li>
+                <li><a href="sub03.html" target="menu" class="ir_pm">menu3</a></li>
+                <li><a href="sub04.html" target="menu" class="ir_pm">menu4</a></li>
+              </ul>
+            </div>
+            <div class="best_iframe">
+              <iframe src="img/best_main00.jpg" frameborder="0" width="100%" height="100%" name="menu"></iframe>
+            </div>
+          </div>
+        </section>
+        <!-- best_contents -->
+        <section class="tab_box">
+          <div class="title">
+            <h2>Top Seller</h2>
+          </div>
+
+          <ul class="seller_box">
+            <li>
+              <a href="#"><img src="img/tap_product01.png" alt="" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/tap_product02.png" alt="" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/tap_product03.png" alt="" /></a>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+    <!-- ///main -->
+    <footer id="footer">
+      <div class="container footer_inner">
+        <section>
+          <ul>
+            <li><span>고객센터</span></li>
+            <li><strong>1566-1140</strong></li>
+            <li>상담시간 : 오전9시~오후6시 (토,일,공휴일 휴무)</li>
+            <li>점심시간 : 정오 12시~오후1시 (상담불가)</li>
+          </ul>
+        </section>
+        <section>
+          <ul>
+            <li><span>NEWS &amp; NOTICE</span></li>
+            <li>[공지] 카드사 무이자 할부 안내</li>
+            <li>[별표] '제주도 바캉스 지원 이벤트' 당첨자 안내</li>
+            <li>[발표] '센텔라'뷰티테스터 당첨자 안내입니다.</li>
+          </ul>
+        </section>
+        <section>
+          <ul class="outlet">
+            <li><span>OUTLET</span></li>
+            <li>Lowest priced ever</li>
+          </ul>
+          <ul class="outlet">
+            <li><span>FAN SKINRx</span></li>
+            <li>Brand supporters</li>
+          </ul>
+        </section>
+      </div>
+    </footer>
+    <!-- //footer -->
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper(".rolling_banner", {
+        spaceBetween: 30,
+        effect: "fade",
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+      var swiper = new Swiper(".product_box", {
+        effect: "coverflow",
+        grabCursor: true,
+        centeredSlides: true,
+        slidesPerView: "auto",
+        coverflowEffect: {
+          rotate: 50,
+          stretch: 0,
+          depth: 100,
+          modifier: 1,
+          slideShadows: true,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+        },
+      });
+    </script>
+  </body>
+</html>

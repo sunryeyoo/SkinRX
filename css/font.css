@@ -3,3 +3,11 @@
   font-weight: 400;
   font-style: normal;
 }
+@import url("https://fonts.googleapis.com/css2?family=Jua&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nanum+Gothic&display=swap");
+
+.roboto-condensed-<uniquifier > {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
